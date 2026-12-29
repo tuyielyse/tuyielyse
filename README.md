@@ -103,3 +103,12 @@ A machine learning project using the Decision Tree algorithm and the Wisconsin B
 ---
 
 *Always learning, building, and improving.&#x20;*
+
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tuyielyse&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tuyielyse&layout=compact&theme=tokyonight)
