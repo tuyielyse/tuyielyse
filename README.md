@@ -107,8 +107,8 @@ A machine learning project using the Decision Tree algorithm and the Wisconsin B
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tuyielyse&show_icons=true&theme=tokyonight)
+You can explore my public repositories and development projects here:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tuyielyse&layout=compact&theme=tokyonight)
+[![GitHub](https://img.shields.io/badge/GitHub-View_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/tuyielyse?tab=repositories)
